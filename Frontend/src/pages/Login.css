@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+.auth-header {
+  padding: 18px 32px;
+  background: #111827;
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.auth-header span {
+  color: #38BDF8;
+}
+
+.auth-card {
+  box-sizing: border-box;
+  max-width: 500px;
+  margin: 100px auto;
+  padding: 40px;
+  border-top: 5px solid #38BDF8;
+  border-radius: 25px;
+  box-shadow: 0 24px 60px rgba(17, 24, 39, .30);
+}
+
+
+.auth-subtitle {
+  margin: 0;
+  color: grey;
+}
+
+.auth-card label {
+  display: block;
+  margin: 20px 0 10px;
+  font-size: 15px;
+}
+
+.auth-card input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #38BDF8;
+  border-radius: 12px;
+  font: inherit;
+}
+
+.auth-card input:focus {
+  outline: 2px solid #38BDF8;
+}
+
+.auth-card .auth-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+    margin: 22px 0 0;
+}
+
+.auth-card input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 15px;
+  border: 0;
+  border-radius: 100px;
+  background:#111827;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+  margin-top: 22px;
+}
+
+.auth-foot {
+  margin: 22px 0 0;
+  text-align: center;
+  color: gray;
+}
+
+.auth-foot a {
+  color: #111827;
+  font-weight: 600;
+  text-decoration-color: #38BDF8;
+}
+
+.auth-header img {
+  display: block;
+  height: 45px;
+}
+
+@media (max-width: 520px) {
+  .auth-card {
+    margin: 24px 16px;
+  }
+}
