@@ -1,0 +1,200 @@
+{
+  "Backend/CarSwipe.API/CarSwipe.API.slnx": {
+    "mtime": 1795450039.5225081,
+    "seen": 1797161720.822415,
+    "ast_hash": "4e4061c8ba5c7d0663e7990f7238eccd",
+    "semantic_hash": "4e4061c8ba5c7d0663e7990f7238eccd"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/CarSwipe.API.csproj": {
+    "mtime": 1795799474.727491,
+    "seen": 1797161720.822415,
+    "ast_hash": "669507802ad79b6e825cb70898b72449",
+    "semantic_hash": "669507802ad79b6e825cb70898b72449"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Controllers/AuthController.cs": {
+    "mtime": 1795799793.1586585,
+    "seen": 1797161720.822415,
+    "ast_hash": "ab2bea1ca5de94280f86de2e6eaa491b",
+    "semantic_hash": "ab2bea1ca5de94280f86de2e6eaa491b"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Controllers/CarsController.cs": {
+    "mtime": 1796934505.9794796,
+    "seen": 1797161720.822415,
+    "ast_hash": "53d631e330bd9f3728c976f5cbd0274b",
+    "semantic_hash": "53d631e330bd9f3728c976f5cbd0274b"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Controllers/MessagesController.cs": {
+    "mtime": 1795451878.056842,
+    "seen": 1797161720.822415,
+    "ast_hash": "e1653ca882879c92864f8db1f8d79a57",
+    "semantic_hash": "e1653ca882879c92864f8db1f8d79a57"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Controllers/SwipesController.cs": {
+    "mtime": 1795451866.7835374,
+    "seen": 1797161720.822415,
+    "ast_hash": "1285a605c09c9d4585ef78f1fde9db9a",
+    "semantic_hash": "1285a605c09c9d4585ef78f1fde9db9a"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/DTOS/CarDTO.cs": {
+    "mtime": 1796158717.4273736,
+    "seen": 1797161720.822415,
+    "ast_hash": "030a9b769236254fbc1bd5d8b10524a9",
+    "semantic_hash": "030a9b769236254fbc1bd5d8b10524a9"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/DTOS/LoginDTO.cs": {
+    "mtime": 1795795710.0410433,
+    "seen": 1797161720.822415,
+    "ast_hash": "227afeb2b6f1585d7abd043e2af45841",
+    "semantic_hash": "227afeb2b6f1585d7abd043e2af45841"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/DTOS/RegisterDTO.cs": {
+    "mtime": 1795794936.6714158,
+    "seen": 1797161720.822415,
+    "ast_hash": "502362873de237e45df974e066c7521d",
+    "semantic_hash": "502362873de237e45df974e066c7521d"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Models/Car.cs": {
+    "mtime": 1795449601.6191545,
+    "seen": 1797161720.822415,
+    "ast_hash": "95047582a65854f8d1bd8001dc04648c",
+    "semantic_hash": "95047582a65854f8d1bd8001dc04648c"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Models/CarImage.cs": {
+    "mtime": 1795449601.6205416,
+    "seen": 1797161720.822415,
+    "ast_hash": "50eed42cebcfac357ae8fbc151d6dfe7",
+    "semantic_hash": "50eed42cebcfac357ae8fbc151d6dfe7"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Models/CarSwipeContext.cs": {
+    "mtime": 1795449601.6191545,
+    "seen": 1797161720.822415,
+    "ast_hash": "0c69630e26d3d9bbc6c69ddd993a1060",
+    "semantic_hash": "0c69630e26d3d9bbc6c69ddd993a1060"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Models/Message.cs": {
+    "mtime": 1795449601.6205416,
+    "seen": 1797161720.822415,
+    "ast_hash": "bb5273d9c16d89446d7e69893363d4f5",
+    "semantic_hash": "bb5273d9c16d89446d7e69893363d4f5"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Models/Swipe.cs": {
+    "mtime": 1795449601.621539,
+    "seen": 1797161720.822415,
+    "ast_hash": "a7afb368a91107ebbaa7dfd7fa0df8f8",
+    "semantic_hash": "a7afb368a91107ebbaa7dfd7fa0df8f8"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Models/User.cs": {
+    "mtime": 1795449601.621539,
+    "seen": 1797161720.822415,
+    "ast_hash": "f32053bd99fa5edb075fabbf87a23d5f",
+    "semantic_hash": "f32053bd99fa5edb075fabbf87a23d5f"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Program.cs": {
+    "mtime": 1795799080.2817454,
+    "seen": 1797161720.822415,
+    "ast_hash": "63d30058adfa86db2cd5ae2b43e52642",
+    "semantic_hash": "63d30058adfa86db2cd5ae2b43e52642"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/Properties/launchSettings.json": {
+    "mtime": 1795450346.1931708,
+    "seen": 1797161720.822415,
+    "ast_hash": "decd1a7e424d33b0f906c67740adfb01",
+    "semantic_hash": "decd1a7e424d33b0f906c67740adfb01"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/appsettings.Development.json": {
+    "mtime": 1795799003.493327,
+    "seen": 1797161720.822415,
+    "ast_hash": "c998eb0433315ca11f11c5e4cbb6b37f",
+    "semantic_hash": "c998eb0433315ca11f11c5e4cbb6b37f"
+  },
+  "Backend/CarSwipe.API/CarSwipe.API/appsettings.json": {
+    "mtime": 1795448817.232836,
+    "seen": 1797161720.822415,
+    "ast_hash": "f7e65dde4e5533740a0d57ac9355c0e8",
+    "semantic_hash": "f7e65dde4e5533740a0d57ac9355c0e8"
+  },
+  "DB/carswipe.sql": {
+    "mtime": 1795797399.7004507,
+    "seen": 1797161720.822415,
+    "ast_hash": "ebf06eca9e943fd647cd9fbf551ad7b3",
+    "semantic_hash": "ebf06eca9e943fd647cd9fbf551ad7b3"
+  },
+  "Frontend/eslint.config.js": {
+    "mtime": 1795797399.7062151,
+    "seen": 1797161720.822415,
+    "ast_hash": "fa91453358b56681481f75f81d1bfccd",
+    "semantic_hash": "fa91453358b56681481f75f81d1bfccd"
+  },
+  "Frontend/package.json": {
+    "mtime": 1796937099.041435,
+    "seen": 1797161720.822415,
+    "ast_hash": "a8cba2a4e4b32799f4b44a25e9afe6c2",
+    "semantic_hash": "a8cba2a4e4b32799f4b44a25e9afe6c2"
+  },
+  "Frontend/src/App.css": {
+    "mtime": 1795797399.710534,
+    "seen": 1797161720.822415,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "Frontend/src/App.jsx": {
+    "mtime": 1796933588.1763752,
+    "seen": 1797161720.822415,
+    "ast_hash": "d98670749a146cfbf25fb2252920833d",
+    "semantic_hash": "d98670749a146cfbf25fb2252920833d"
+  },
+  "Frontend/src/api.js": {
+    "mtime": 1796935985.1907606,
+    "seen": 1797161720.822415,
+    "ast_hash": "a9f8c5d6975c98152c7f8f81f3daabca",
+    "semantic_hash": "a9f8c5d6975c98152c7f8f81f3daabca"
+  },
+  "Frontend/src/index.css": {
+    "mtime": 1795797399.710534,
+    "seen": 1797161720.822415,
+    "ast_hash": "d41d8cd98f00b204e9800998ecf8427e",
+    "semantic_hash": "d41d8cd98f00b204e9800998ecf8427e"
+  },
+  "Frontend/src/main.jsx": {
+    "mtime": 1795797399.710534,
+    "seen": 1797161720.822415,
+    "ast_hash": "51fd21c378330142b61bf8d1ef3795ef",
+    "semantic_hash": "51fd21c378330142b61bf8d1ef3795ef"
+  },
+  "Frontend/src/pages/Login.css": {
+    "mtime": 1796933588.1921017,
+    "seen": 1797161720.822415,
+    "ast_hash": "cc36394eff8b80a5cb12174d9cfa63ac",
+    "semantic_hash": "cc36394eff8b80a5cb12174d9cfa63ac"
+  },
+  "Frontend/src/pages/Login.jsx": {
+    "mtime": 1796936867.571018,
+    "seen": 1797161720.822415,
+    "ast_hash": "e4121c8d7e94f071dc8e6b9b2f96462a",
+    "semantic_hash": "e4121c8d7e94f071dc8e6b9b2f96462a"
+  },
+  "Frontend/src/pages/Register.jsx": {
+    "mtime": 1796936137.0287893,
+    "seen": 1797161720.822415,
+    "ast_hash": "57076019d542fad86d7958b374c0a5da",
+    "semantic_hash": "57076019d542fad86d7958b374c0a5da"
+  },
+  "Frontend/vite.config.js": {
+    "mtime": 1795797399.7151754,
+    "seen": 1797161720.822415,
+    "ast_hash": "9331e7d7740bf0286a7f5666477715da",
+    "semantic_hash": "9331e7d7740bf0286a7f5666477715da"
+  },
+  "Frontend/README.md": {
+    "mtime": 1795797399.7062151,
+    "seen": 1797161720.822415,
+    "ast_hash": "abfa161e3e5434e3e85394bf03d387a4",
+    "semantic_hash": "abfa161e3e5434e3e85394bf03d387a4"
+  },
+  "Frontend/index.html": {
+    "mtime": 1796937372.0814087,
+    "seen": 1797161720.822415,
+    "ast_hash": "3f702b82f86e724beda298a2386f1af6",
+    "semantic_hash": "3f702b82f86e724beda298a2386f1af6"
+  }
+}
