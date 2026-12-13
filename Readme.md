@@ -19,7 +19,7 @@ Használtautó-kereső „Tinder-stílusban”: a felhasználók autókat böng�
 | `Backend/` | ASP.NET Core API (`CarSwipe.API`) |
 | `DB/` | Adatbázis-export (`carswipe.sql`) |
 | `Dokumentáció/` | Dokumentáció és prezentáció |
-| `kocss/` | Autóképek |
+| `autokepek/` | Autóképek |
 
 ## Indítás
 
