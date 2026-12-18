@@ -1,4 +1,4 @@
-import './Login.css'
+import '../css/Login.css'
 import logo from '../assets/CarSwipeLogo.png'
 import { useState } from 'react'
 import { API_URL } from '../api.js'
@@ -33,6 +33,7 @@ export default function Login() {
       storage.setItem('token', data.token)
       storage.setItem('user', JSON.stringify({userId : data.userId, name: data.name, email: data.email}))
       alert("Helo", data.name)
+      window.location.hash = '#swipe'
       
     } catch (err) {
       setError("Nem sikerült bejelentkezni")
