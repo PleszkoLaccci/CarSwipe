@@ -122,7 +122,7 @@ namespace CarSwipe.API.Controllers
                 issuer: config["Jwt:Issuer"],
                 audience: config["Jwt:Audience"],
                 claims: claims,
-                expires: DateTime.UtcNow.AddYears(1),   // 1 év
+                expires: DateTime.UtcNow.AddYears(1),   
                 signingCredentials: new SigningCredentials(key, SecurityAlgorithms.HmacSha256));
 
             
